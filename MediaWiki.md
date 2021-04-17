@@ -4,6 +4,10 @@ https://www.mediawiki.org
 ### Tech Stack
 PHP 7.3+
 
+### Platform
+* [Commons android app](https://github.com/commons-app/apps-android-commons) (need further investigation)
+* A full set of documented APIs with lots of client libraries
+
 ### Storage Model
 MariaDB is recommended.
 
@@ -35,11 +39,12 @@ If the file is not visual (like an image or video) a icon is used instead of thu
 
 ### Pros
 * Credible code quality
+* Clear API
 * A variety of plugins available
 * Multi-classification model
 * Support for non-image file formats
 * Interoperability with Wikipedia, Wikidata and other MediaWiki sites
 
 ### Cons
-* Cannot run over a large set of existing files on a read-only partition (Need more investigation here)
+* Cannot run over a large set of existing files on a read-only partition? (not sure)
 * Not optimized for photo gallery use
