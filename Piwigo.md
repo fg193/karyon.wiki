@@ -75,6 +75,7 @@ Preview for RAW images and other files is afaik not supported, albeit Piwigo cou
 * Active community with lots of extensions
 * Native and customizable EXIF / IPTC metadata support
 * Decent customizable responsive theme
+* Support user rating and comments
 
 ### Cons
 * Frontend and backend heavily coupled
