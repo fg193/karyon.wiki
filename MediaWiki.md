@@ -36,6 +36,7 @@ EXIF metadata is shown at the bottom of the page (however too verbose).
 
 ### WikiData Taxonomy
 https://www.wikidata.org/wiki/Wikidata:Introduction
+https://www.wikidata.org/wiki/Help:Data_type
 
 ![Linked Data - San Francisco](https://upload.wikimedia.org/wikipedia/commons/6/60/Linked_Data_-_San_Francisco.svg)
 
