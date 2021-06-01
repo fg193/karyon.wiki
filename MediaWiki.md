@@ -41,7 +41,7 @@ https://www.wikidata.org/wiki/Wikidata:Introduction
 
 > The Wikidata repository consists mainly of **items**, each one having a label, a description and any number of **aliases**. Items are uniquely identified by a Q followed by a number, such as [Douglas Adams (Q42)](https://www.wikidata.org/wiki/Q42).
 >
-> **Statements** describe detailed characteristics of an Item and consist of a **property** and a value. Properties in Wikidata have a P followed by a number, such as with [educated at (P69)](https://www.wikidata.org/wiki/P69).
+> **Statements** describe detailed characteristics of an Item and consist of a **property** and a value. Properties in Wikidata have a P followed by a number, such as with [educated at (P69)](https://www.wikidata.org/wiki/Property:P69).
 >
 > For a person, you can add a property to specify where they were educated, by specifying a value for a school. For buildings, you can assign geographic coordinates properties by specifying longitude and latitude values. Properties can also link to external databases. A property that links an item to an external database, such as an authority control database used by libraries and archives, is called an identifier. Special Sitelinks connect an item to corresponding content on client wikis, such as Wikipedia, Wikibooks or Wikiquote.
 >
