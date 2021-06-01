@@ -23,8 +23,8 @@ https://www.mediawiki.org/wiki/Manual:Configuring_file_uploads
 > If you only maintain a small wiki with few uploaded images, you could turn this off by setting `$wgHashedUploadDirectory = false`, all images are uploaded in `$wgUploadDirectory` itself. (e.g. `$IP/images/foo.jpg`)
 
 ### Article / File Taxonomy
-https://www.mediawiki.org/wiki/Help:Categories
-https://www.mediawiki.org/wiki/Manual:Categorylinks_table
+- https://www.mediawiki.org/wiki/Help:Categories
+- https://www.mediawiki.org/wiki/Manual:Categorylinks_table
 
 Each page could be assigned with multiple categories, including category pages themselves.
 
@@ -35,8 +35,8 @@ Each page could be assigned with multiple categories, including category pages t
 EXIF metadata is shown at the bottom of the page (however too verbose).
 
 ### WikiData Taxonomy
-https://www.wikidata.org/wiki/Wikidata:Introduction
-https://www.wikidata.org/wiki/Help:Data_type
+- https://www.wikidata.org/wiki/Wikidata:Introduction
+- https://www.wikidata.org/wiki/Help:Data_type
 
 ![Linked Data - San Francisco](https://upload.wikimedia.org/wikipedia/commons/6/60/Linked_Data_-_San_Francisco.svg)
 
