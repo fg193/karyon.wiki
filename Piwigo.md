@@ -26,6 +26,7 @@ The design phase and the runtime phase are deeply divided. The rating and privac
 * Each file belongs to a physical album. Physical album is the reflection of a directory in the file system hierarchy, and hence cannot be edited independently. The [Physical Photo Mover](https://piwigo.org/ext/extension_view.php?eid=859) extension moves physical album metadata together with the actual file system directory, to prevent additional metadata such as tags and virtual album from missing during file system hierarchy changes.
 * Each file belongs to zero, one or multiple virtual albums. However a virtual album cannot have multiple parents.
 * You can choose any photo as the representative thumbnail for an album, and a random one will be chosen if not specified.
+* The album hierarchies are stored as a lineage column (i.e. [materialized paths](https://stackoverflow.com/q/4048151)).
 
 #### Calendar
 Two calendars are automatically generated: one is based on the EXIF creation date, the other Piwigo post (read: first sync or upload) date.
