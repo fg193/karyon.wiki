@@ -24,6 +24,7 @@ https://www.mediawiki.org/wiki/Manual:Configuring_file_uploads
 
 ### Article / File Taxonomy
 - https://www.mediawiki.org/wiki/Help:Categories
+- https://www.mediawiki.org/wiki/Manual:Category_table
 - https://www.mediawiki.org/wiki/Manual:Categorylinks_table
 
 Each page could be assigned with multiple categories, including category pages themselves.
