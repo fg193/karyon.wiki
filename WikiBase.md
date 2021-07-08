@@ -1,11 +1,10 @@
-# WikiBase
 https://wikiba.se
 
-### Tech Stack
+# Tech Stack
 - PHP 7.3+
 - Use MediaWiki as its front end
 
-### Taxonomy
+# Taxonomy
 - https://www.wikidata.org/wiki/Wikidata:Introduction
 - https://www.wikidata.org/wiki/Help:Data_type
 
