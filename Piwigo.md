@@ -1,4 +1,3 @@
-## Piwigo
 https://github.com/Piwigo/Piwigo
 
 ### Tech Stack
