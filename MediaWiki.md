@@ -1,4 +1,3 @@
-## MediaWiki
 https://www.mediawiki.org
 
 ### Tech Stack
